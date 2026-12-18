@@ -5,13 +5,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg">
-  <img src="./profile/cards/header-dark.svg" width="100%" alt="Vyas S | AI Engineer / LLM Architect | Chennai, India">
+  <img src="./profile/cards/header-dark.svg" width="100%" alt="Vyas S | AI Development &amp; Generative AI | Chennai, India">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-  <img src="./profile/cards/about-dark.svg" width="100%" alt="About me: Building RONIN, an 800M-parameter language model; Exploring decoder transformers and agentic AI; Building AI backends, RAG and motorsport ML; Started B.Tech AI &amp; ML at St. Joseph&apos;s College">
+  <img src="./profile/cards/about-dark.svg" width="100%" alt="About me: Building RONIN, an 800M-parameter language model; Exploring decoder transformers and agentic AI; Building AI backends, RAG and motorsport ML; Started B.Tech AI &amp; DS at St. Joseph&apos;s College">
 </picture>
 
 <picture>
