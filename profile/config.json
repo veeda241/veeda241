@@ -1,0 +1,170 @@
+{
+  "username": "veeda241",
+  "name": "VYAS",
+  "fullName": "Vyas S",
+  "role": "AI Engineer / LLM Architect",
+  "location": "Chennai, India",
+  "subtitle": "B.Tech AI & ML · Class of 2028",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": {
+      "left": 350,
+      "top": 105,
+      "width": 385,
+      "height": 385
+    },
+    "removeBlueSky": true
+  },
+  "about": [
+    {
+      "message": "Building RONIN, an 800M-parameter language model",
+      "when": "currently"
+    },
+    {
+      "message": "Exploring decoder transformers and agentic AI",
+      "when": "this week"
+    },
+    {
+      "message": "Building AI backends, RAG and motorsport ML",
+      "when": "ongoing"
+    },
+    {
+      "message": "Started B.Tech AI & ML at St. Joseph's College",
+      "when": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "siPytorch"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "siFastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "Hugging Face",
+      "icon": "siHuggingface"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "siMongodb"
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "siTensorflow"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "siScikitlearn"
+    },
+    {
+      "name": "LangChain",
+      "icon": "siLangchain"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "Flask",
+      "icon": "siFlask"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Tessellate AI",
+      "link": "https://github.com/veeda241/Tessellate-AI",
+      "description": "Counterfactual F1 pit-stop strategy evaluation.",
+      "language": "Python",
+      "tags": [
+        "CatBoost",
+        "FastAPI",
+        "Motorsport"
+      ]
+    },
+    {
+      "name": "RobinHood AI",
+      "link": "https://github.com/veeda241/RobinHood",
+      "description": "Privacy-preserving tax optimization and compliance.",
+      "language": "Python",
+      "tags": [
+        "Flask",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "NOVA",
+      "link": "https://github.com/veeda241/NOVA-",
+      "description": "Multimodal AI with voice, vision and emotional context.",
+      "language": "Python",
+      "tags": [
+        "SLM",
+        "React",
+        "ML"
+      ]
+    },
+    {
+      "name": "Krishi Anuman X",
+      "link": "https://github.com/veeda241/KRISHI-ANUMAN-X",
+      "description": "Multimodal crop-risk prediction and agentic RAG.",
+      "language": "Python",
+      "tags": [
+        "AgriTech",
+        "KAN",
+        "RAG"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/veeda241",
+      "icon": "siGithub"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/vyas-s-veeda/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://veeda241.github.io/portfolio/",
+      "icon": "web"
+    },
+    {
+      "name": "Repositories",
+      "url": "https://github.com/veeda241?tab=repositories",
+      "icon": "repo"
+    }
+  ]
+}
