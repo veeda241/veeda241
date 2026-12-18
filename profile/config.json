@@ -2,9 +2,9 @@
   "username": "veeda241",
   "name": "VYAS",
   "fullName": "Vyas S",
-  "role": "AI Engineer / LLM Architect",
+  "role": "AI Development & Generative AI",
   "location": "Chennai, India",
-  "subtitle": "B.Tech AI & ML · Class of 2028",
+  "subtitle": "B.Tech AI & Data Science · Class of 2028",
   "avatar": {
     "file": "avatar.jpg",
     "crop": {
@@ -29,7 +29,7 @@
       "when": "ongoing"
     },
     {
-      "message": "Started B.Tech AI & ML at St. Joseph's College",
+      "message": "Started B.Tech AI & DS at St. Joseph's College",
       "when": "2024"
     }
   ],
