@@ -1,0 +1,26 @@
+{
+  "name": "veeda241-profile",
+  "version": "1.0.0",
+  "description": "Self-updating animated contribution-square profile README",
+  "scripts": {
+    "test": "node profile/check.mjs",
+    "render": "node profile/render.mjs",
+    "fetch": "node profile/fetch.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@xmldom/xmldom": "0.9.12",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
